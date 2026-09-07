@@ -10,6 +10,8 @@ El logotipo de **Creatorly** utiliza el concepto *Monogram + Meaning* combinado 
 - **Colores:** Trazo en `--color-primary` (`#7c3aed`) y nodo central en blanco (`#ffffff`).
 - **Especificación técnica y SVG:** Ver detalle completo en [Identidad de Marca y Sistema de Diseño](identidad-de-marca).
 
+![Logo Creatorly](assets/logo-creatorly.png)
+
 ```xml
 <svg viewBox="0 0 120 120" width="80" height="80" fill="none" xmlns="http://www.w3.org/2000/svg">
   <path d="M 84.6 30.7 A 42 42 0 1 1 84.6 89.3" stroke="#7c3aed" stroke-width="15" stroke-linecap="round"/>
