@@ -83,16 +83,16 @@ flowchart TD
 
 Capas de la SPA (de afuera hacia adentro): **enrutamiento** (router + guards) → **vistas** (páginas SFC) → **componentes reutilizables** (presentación, con los gráficos Chart.js aislados en `components/charts/`) → **services** (toda la lógica, tipada con `interfaces/` y `dtos/`) → **stores de Pinia** (solo el array de cada entidad) → **StorageService** (única puerta a LocalStorage) → **LocalStorage** (persistencia simulada). La siembra inicial (`PiniaConfig`) sigue ese mismo camino: `seeders/` → `StorageService` → stores (hidratación). El botón de "restablecer datos demo" es una excepción deliberada y documentada: `DemoDataService.reset()` escribe a la vez en `StorageService` y directamente en los 4 stores, para no depender del timing del watcher que normalmente persiste los cambios. El servidor solo entrega estáticos; toda la ejecución ocurre en el navegador del cliente.
 
-## Anexo: capturas de las 7 páginas
+## Anexo: capturas de las páginas
 
-> Los sketches originales de la Fase 0 quedaron desactualizados frente a la app real ya implementada. Pendiente: reemplazar cada fila con una captura real de la página.
+> Los sketches originales de la Fase 0 quedaron desactualizados frente a la app real ya implementada.
 
 | # | Página | Captura |
 |---|---|---|
-| 1 | Home | _(pendiente)_ |
-| 2 | Login | _(pendiente)_ |
-| 3 | Pedidos (CRUD #2 + selector/tabla/Chart.js) | _(pendiente)_ |
-| 4 | Crear / Editar Pedido | _(pendiente)_ |
-| 5 | Creadores (solo-admin, CRUD #1) | _(pendiente)_ |
-| 6 | Reportes (selector/tabla/Chart.js) | _(pendiente)_ |
-| 7 | Usuarios (solo-admin) | _(pendiente)_ |
+| 1 | Home | ![Home admin](assets/home-admin.png)<br>![Home coordinador](assets/home-coord.png) |
+| 2 | Login | ![Login](assets/login-version1.png) |
+| 3 | Pedidos (CRUD #2 + selector/tabla/Chart.js) | ![Pedidos filtrado por estado](assets/pedidos-sketch1.png)<br>![Pedidos filtrado por marca](assets/pedidos-sketch2.png) |
+| 4 | Crear / Editar Pedido | ![Crear pedido](assets/crear-pedido.png)<br>![Editar pedido](assets/editar-pedido.png) |
+| 5 | Creadores (solo-admin, CRUD #1) | ![Creadores](assets/creadores-admin.png) |
+| 6 | Reportes (selector/tabla/Chart.js) | ![Reportes: pedidos por mes](assets/reportes-chart1.png)<br>![Reportes: pedidos por estado](assets/reportes-chart2.png)<br>![Reportes: pedidos por creador](assets/reportes-chart3.png)<br>![Reportes: presupuesto por marca](assets/reportes-chart4.png) |
+| 7 | Usuarios (solo-admin) | ![Usuarios](assets/usuarios-admin.png) |
