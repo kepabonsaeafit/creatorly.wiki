@@ -12,11 +12,7 @@ El logotipo de **Creatorly** utiliza el concepto *Monogram + Meaning* combinado 
 
 ![Logo Creatorly](assets/logo-creatorly.png)
 
-```xml
-<svg viewBox="0 0 120 120" width="80" height="80" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <path d="M 84.6 30.7 A 42 42 0 1 1 84.6 89.3" stroke="#7c3aed" stroke-width="15" stroke-linecap="round"/>
-  <rect x="76" y="51" width="24" height="24" rx="2" transform="rotate(45 88 63)" fill="#ffffff"/>
-</svg>
+
 ```
 
 ## 2. Modelo verbal definitivo
