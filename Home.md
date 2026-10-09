@@ -1,19 +1,17 @@
-# Creatorly
+# 🎬 Welcome to the Creatorly wiki!
+Creatorly is a web application (dashboard) for running a UGC creator agency. It centralizes the agency's operation: the catalog of creators, the brands that request content, and the orders that connect both, from the request to the delivery.
 
-**Creatorly** es un dashboard interno (SPA en Vue.js 3) para gestionar la operación de una agencia de creadores de contenido UGC: su catálogo de **creadores**, las **marcas** que les solicitan contenido y los **pedidos** que conectan a ambos — desde la solicitud hasta la entrega — con presupuesto y seguimiento de estado. En esta primera versión los datos se simulan en el LocalStorage del navegador.
+# 👥 The Team
+Our team consists of:
+- Kevin Pabón
+- Felipe Gómez
+- Gerónimo Montes
 
-## Integrantes
-
-| Integrante | Rol en el equipo |
-|---|---|
-| Kevin Pabón | Arquitecto / líder — repo, modelos, rutas, revisión de PRs |
-| Gerónimo Montes | Autenticación, roles y páginas solo-admin |
-| Felipe Gómez | Gráficos Chart.js, pedidos y reportes |
-
-## Páginas de este wiki
-
-- [Entregable 1 Parte 1](entregable) — logo, modelo verbal, diagrama de clases y de arquitectura
-- [Identidad de Marca y Sistema de Diseño](identidad-de-marca) — brand kit, logo SVG, tokens y guía de UI
-- [Guía de estilo de programación](guia-de-estilo) — linter + convenciones manuales
-- [Reglas de programación](reglas-de-programacion) — reglas por categorías
-- [Pantallazos](pantallazos) — capturas de las secciones más importantes
+# 🔗 Links
+- [Deliverable 1](https://github.com/kepabonsaeafit/creatorly/wiki/Deliverable-1) - The artifacts of the deliverable 1 including team logo, verbal model, class diagram, and architecture diagram.
+- [Frontend Style Guide](https://github.com/kepabonsaeafit/creatorly/wiki/Frontend-Style-Guide)
+- [Frontend Programming Rules](https://github.com/kepabonsaeafit/creatorly/wiki/Frontend-Programming-Rules)
+- [Screenshots](https://github.com/kepabonsaeafit/creatorly/wiki/Screenshots)
+- [Deliverable 2](https://github.com/kepabonsaeafit/creatorly/wiki/Deliverable-2) - The artifacts of the deliverable 2 including class diagram and three architecture diagrams.
+- [Backend Style Guide](https://github.com/kepabonsaeafit/creatorly/wiki/Backend-Style-Guide)
+- [Backend Programming Rules](https://github.com/kepabonsaeafit/creatorly/wiki/Backend-Programming-Rules)
