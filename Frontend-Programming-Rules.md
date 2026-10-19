@@ -1,6 +1,6 @@
 # General Rules
 ### Case
-- Files should be named in pascal case unless specified by other rules in this document. The files of `utils/` and `router/` use camel case.
+- Files should be named in pascal case unless specified by other rules in this document. The files of `router/` use camel case.
 - Variables and functions use camel case.
 ### Language
 - Everything is written in English: identifiers, file names, comments, UI text, and documentation. Only the proper names in the seed data are the exception.
@@ -40,6 +40,12 @@
 - Write the filters and aggregations as pure static methods over the arrays already fetched from the API.
 - Do not duplicate the business validations of the backend. Show the error message of the API in a toast.
 
+# Utils
+- Define each util as a class of static methods, in its own file named in pascal case with the `Util` suffix (`DateUtil.ts`, `ErrorUtil.ts`).
+- Do not write constants or functions outside the class. Constants are `static readonly` and internal helpers are `private static`.
+- Utils hold generic helpers: formatting, labels, colors, errors, and strings. They do not call the API and do not read the store.
+- Views and components call them as `XUtil.method()` (`DateUtil.format(order.requestDate)`).
+
 # Stores
 - Use Pinia only for the session: the SessionStore keeps the token and the current user.
 - Nobody touches local storage directly: the session token is persisted through the storage service.
@@ -60,7 +66,8 @@
   - Computed variables
   - Functions
   - Watchers
-- Selectors are only the variables bound with `v-model` to a `<select>`. Any other reactive variable goes in the reactive variables.
+- Selectors are the option lists that feed a `<select>`. Name them with the `selector` prefix (`selectorStatuses`) and shape them as `{ value, label }` options typed with `SelectOptionInterface`.
+- The value bound with `v-model` to a `<select>` is a reactive variable, not a selector.
 - Do not define reusable code inside a view. Use a util for this instead.
 - Do not call a store from a view.
 - Do not write a chart inside a view. Charts live in the charts folder of the components.
